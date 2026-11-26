@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Hello, World!</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+
+<h1>My Doctor's Appointment</h1>
+
+<p>Fill in the form below to book your appointment!</p>
+
+<hr>
+
+<form>
+
+  <fieldset>
+    <legend>Personal deatails</legend>
+    <label>Your name</label>
+    <input type='text' placeholder="Enter your full name"><br>
+
+    <label>patient ID</label>
+     <input type='password' placeholder="your seceret ID"><br>
+
+     <label>Date of birth</label><br>
+     <input type="date"><br>
+     </fieldset>
+
+     <fieldset>
+      <legend>Your visit</legend>
+      
+      <label>Choose your doctor</label><br>
+      <select id="doctor">
+        <option value="">-- Select a doctor --</option>
+
+<option value="dr-ray">Dr. Ray — General</option>
+
+<option value="dr-lee">Dr. Lee — Teeth</option>
+
+<option value="dr-sam">Dr. Sam — Eyes</option>
+      </select><br>
+
+      <label>Why are you visiting?</label><br>
+      <input type="radio"> Fever<br>
+
+<input type="radio"> Cold<br>
+
+<input type="radio"> Checkup<br>
+
+<input type="radio"> Tooth Pain<br><br>
+
+<label>Any notes for the doctor?</label>
+<textarea rows="3" cols="35" 
+placeholder="e.g. I have had a sore throat for 2 days."></textarea><br>
+
+  </fieldset>
+  <fieldset>
+    <legend>preferred visit day</legend>
+    <input type="checkbox"> Monday<br>
+
+<input type="checkbox" > Wednesday<br>
+
+<input type="checkbox" > Friday<br>
+  </fieldset>
+  <br>
+
+<input type="submit" value="Book My Appointment">
+</form>
+  </body>
+</html>
